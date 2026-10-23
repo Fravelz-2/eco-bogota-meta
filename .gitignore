@@ -1,0 +1,8 @@
+# Subrepos independientes
+app/
+web/
+api/
+
+# Sistema / editor
+.DS_Store
+*.swp

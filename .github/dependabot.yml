@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # api/, web/ y app/ son repos independientes (gitignored aquí).
+  # Sus updates viven en eco-bogota-api, eco-bogota-web y eco-bogota-app.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    labels: [dependencies, ci]
+    groups:
+      actions:
+        patterns: ["*"]

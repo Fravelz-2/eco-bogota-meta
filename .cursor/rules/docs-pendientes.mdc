@@ -1,0 +1,32 @@
+---
+description: Documentación de pendientes en docs/
+globs: docs/**/*
+alwaysApply: false
+---
+
+# Documentación (docs/)
+
+## Fuente de verdad
+
+Solo existen documentos de **trabajo pendiente**:
+
+1. [docs/pendientes.md](../../docs/pendientes.md) — lista única de lo que falta
+2. [docs/piloto.md](../../docs/piloto.md) — guía del piloto con usuarios
+
+No recrear inventarios de gaps, auditorías ni carpetas `tareas/done/`.
+
+## Al completar un pendiente
+
+1. Marcar el checkbox en `pendientes.md` o `piloto.md`.
+2. Si el ítem desaparece por completo, eliminar esa sección (no archivar en otro doc).
+3. Actualizar la fecha «Última actualización» en `pendientes.md`.
+
+## Al detectar un pendiente nuevo
+
+1. Añadirlo a `pendientes.md` con: qué falta, por qué importa, pasos concretos.
+2. Si es solo del piloto, añadirlo a `piloto.md`.
+3. No crear fichas YAML ni carpetas `todo/blocked/done`.
+
+## Commits
+
+- Cambios en `docs/` → repo meta (raíz).

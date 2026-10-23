@@ -1,0 +1,48 @@
+---
+description: Workspace EcoBogotá — estructura, vocabulario y puertos
+alwaysApply: true
+---
+
+# Workspace — eco-bogota
+
+La raíz es el repo meta **eco-bogota-meta** (config del workspace). Cada subcarpeta de código es un repo independiente.
+
+```
+eco-bogota/          # repo eco-bogota-meta (.cursor, run.sh, setup.sh)
+├── app/             # Flutter — repo eco-bogota-app
+├── web/             # Next.js — repo eco-bogota-web
+├── api/             # NestJS — repo eco-bogota-api
+└── docs/            # documentación compartida
+```
+
+## Cómo interpretar al usuario
+
+| Usuario dice | Proyecto | Carpeta | Identificador |
+| --- | --- | --- | --- |
+| web, landing, next, eco-bogota-web | Web | `web/` | `eco-bogota-web` |
+| api, backend, nest, eco-bogota-api | API | `api/` | `eco-bogota-api` |
+| app, móvil, flutter, eco-bogota-app | Móvil | `app/` | `eco-bogota-app` |
+
+Si no especifica, **inferir por contexto**. Ante duda, preguntar.
+
+## Puertos y entorno
+
+| App | Comando | URL / destino |
+| --- | --- | --- |
+| Web | `./run.sh web` o `pnpm dev` en `web/` | `http://localhost:3000` |
+| API | `./run.sh api` o `pnpm run start:dev` en `api/` | `http://localhost:3001` |
+| Móvil | `./run.sh app` / `flutter run` en `app/` | emulador / dispositivo |
+
+## Reglas
+
+- **Critical path 2026 = `web/` + `api/`.** Flutter `app/` está frozen (no-2026) salvo ADR que lo reabra.
+- Cambios Flutter → `app/` (commit en ese repo)
+- Cambios Next.js → `web/` (commit en ese repo)
+- Cambios API → `api/` (commit en ese repo)
+- Cambios en `.cursor/`, `run.sh`, `setup.sh`, `dev.sh`, `docs/`, `README*` → commit en la raíz (`eco-bogota-meta`)
+- `/auto-commit` en el subproyecto afectado (ver `app/.cursor`, `web/.cursor`, `api/.cursor`)
+- `/update-docs` con modo `sync-en` para sincronizar README ES → EN
+- `/auditoria-completa` — las 13 auditorías y plan global; `/auditoria` — índice; scope `web`, `api`, `app` o `all`
+- Checklists por subrepo en `{web,api,app}/.cursor/commands/auditoria-*.md`; orquestadores en `.cursor/commands/`
+- No mezclar dependencias entre carpetas
+- No hacer `git commit` desde la raíz para archivos de `app/`, `web/` o `api/`
