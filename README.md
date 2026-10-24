@@ -1,33 +1,65 @@
-# EcoBogotá Meta
+<h1 align="center">EcoBogotá Meta</h1>
 
-[English version](./README.EN.md)
+<p align="center">
+  <img src="assets/readme-hero.jpg" alt="Banner sobrio de tres carpetas unidas" width="100%">
+</p>
 
-Workspace de desarrollo de EcoBogotá. No contiene las aplicaciones: guarda los scripts para clonarlas y la documentación compartida. El código vive en [eco-bogota-web](https://github.com/FraVelz/eco-bogota-web), [eco-bogota-api](https://github.com/FraVelz/eco-bogota-api) y [eco-bogota-app](https://github.com/FraVelz/eco-bogota-app).
+<p align="center">Scripts para clonar los otros tres repos. No es un proyecto para enseñar.</p>
 
-| | |
-| --- | --- |
-| Autor | [Fravelz](https://github.com/FraVelz) |
-| Licencia | No hay archivo de licencia en el repositorio. |
+No contiene las apps. `setup.sh` clona web, API y app. El código está en esos tres repositorios. El workflow de CI se llama `meta-ci.yml`.
 
-## Tecnologías
+<p align="center">
+  <a href="https://github.com/FraVelz/eco-bogota-meta/actions/workflows/meta-ci.yml"><img src="https://github.com/FraVelz/eco-bogota-meta/actions/workflows/meta-ci.yml/badge.svg" alt="Estado de CI"></a>
+</p>
 
-- Shell
-- Los subrepos traen su propia pila (Next.js, NestJS, Flutter)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bash,git&theme=dark&perline=6">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=bash,git&theme=light&perline=6">
+      <img alt="Bash, Git" src="https://skillicons.dev/icons?i=bash,git&perline=6">
+    </picture>
+  </a>
+</p>
 
-## Estructura base
+## ✨ Características
 
-Esqueleto del repositorio. El contenido interno cambia; estas piezas se mantienen.
+- `setup.sh` clona eco-bogota-web, eco-bogota-api y eco-bogota-app.
+- `dev.sh` y `run.sh` arrancan el entorno local.
+- No es una pieza que se muestre sola.
 
-```text
-docs/       documentación compartida
-setup.sh    clona web, api y app
-dev.sh      arranque local
-run.sh      arranque local
-```
+> [!NOTE]
+> Este repo no trae el mapa ni la API. Si faltan las otras carpetas, `setup.sh` es el paso.
 
-## Puesta en marcha
+## 🛠️ Tecnologías
+
+- **Shell** — los tres scripts de la raíz.
+- **Git** — clona los otros repos.
+
+## 🚀 Inicio rápido
 
 ```bash
 ./setup.sh
 ./dev.sh
 ```
+
+> [!IMPORTANT]
+> El badge de CI apunta a `meta-ci.yml`, no a un `ci.yml` que aquí no existe.
+
+## 📖 Uso
+
+`./run.sh` es el otro arranque local, al lado de `./dev.sh`.
+
+> [!TIP]
+> Para ver el piloto, entra a eco-bogota-web y eco-bogota-api. Esta carpeta solo los junta.
+
+## 🤝 Contribuir
+
+> [!CAUTION]
+> No lo pongas en una lista de proyectos. Es el andamio para clonar los otros tres.
+
+Repositorio de [FraVelz](https://github.com/FraVelz).
+
+## 📄 Licencia
+
+Este repositorio no incluye un archivo de licencia.
