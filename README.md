@@ -22,7 +22,7 @@ No contiene las apps. `setup.sh` clona web, API y app. El código está en esos 
   </a>
 </p>
 
-## ✨ Características
+## Características
 
 - `setup.sh` clona eco-bogota-web, eco-bogota-api y eco-bogota-app.
 - `dev.sh` y `run.sh` arrancan el entorno local.
@@ -31,12 +31,12 @@ No contiene las apps. `setup.sh` clona web, API y app. El código está en esos 
 > [!NOTE]
 > Este repo no trae el mapa ni la API. Si faltan las otras carpetas, `setup.sh` es el paso.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - **Shell** — los tres scripts de la raíz.
 - **Git** — clona los otros repos.
 
-## 🚀 Inicio rápido
+## Inicio rápido
 
 ```bash
 ./setup.sh
@@ -46,20 +46,20 @@ No contiene las apps. `setup.sh` clona web, API y app. El código está en esos 
 > [!IMPORTANT]
 > El badge de CI apunta a `meta-ci.yml`, no a un `ci.yml` que aquí no existe.
 
-## 📖 Uso
+## Uso
 
 `./run.sh` es el otro arranque local, al lado de `./dev.sh`.
 
 > [!TIP]
 > Para ver el piloto, entra a eco-bogota-web y eco-bogota-api. Esta carpeta solo los junta.
 
-## 🤝 Contribuir
+## Contribuir
 
 > [!CAUTION]
 > No lo pongas en una lista de proyectos. Es el andamio para clonar los otros tres.
 
 Repositorio de [FraVelz](https://github.com/FraVelz).
 
-## 📄 Licencia
+## Licencia
 
 Este repositorio no incluye un archivo de licencia.
