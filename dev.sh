@@ -32,7 +32,7 @@ if [ "$WITH_POSTGRES" = true ]; then
     echo "→ Docker no disponible; instala Docker o omite --postgres"
     exit 1
   fi
-  if ! docker ps --format '{{.Names}}' | grep -qx eco-bogota-postgres; then
+  if ! grep -qx eco-bogota-postgres < <(docker ps --format '{{.Names}}'); then
     echo "→ Iniciando Postgres (eco-bogota-postgres)…"
     docker run -d --name eco-bogota-postgres \
       -e POSTGRES_USER=ecobogota \
